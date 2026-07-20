@@ -1,0 +1,21 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 19132
+  },
+  "account": {
+    "username": "AFK_Bot",
+    "offlineMode": true
+  },
+  "startupMessage": "AFK Bot online (1.26.x)",
+  "keepAlive": {
+    "enabled": true,
+    "intervalSeconds": 240,
+    "message": "."
+  },
+  "reconnect": {
+    "initialDelayMs": 5000,
+    "maxDelayMs": 300000
+  },
+  "logTimestamps": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "bedrock-afk-bot",
+  "version": "1.0.0",
+  "description": "Simple Minecraft Bedrock 1.26.x AFK bot using bedrock-protocol",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "author": "zynexpro52-ops",
+  "license": "MIT",
+  "dependencies": {
+    "bedrock-protocol": "^1.0.0"
+  }
+}
